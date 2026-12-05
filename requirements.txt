@@ -1,0 +1,4 @@
+langchain-core
+langgraph
+pydantic
+langchain-google-genai
